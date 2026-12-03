@@ -1,0 +1,16 @@
+Screen all CVs in the uploaded folder/ZIP for:
+- Role: [B2B Sales Executive / Order Booker / Bike Rider / Cargo Driver / Warehouse Manager / Warehouse Floor Supervisor / Packing Staff / HR Assistant / Account Officer / Graphic Designer]
+- City: [Karachi - e.g. SITE Area / Zia Colony / Lahore / Multan / Islamabad / Peshawar]
+- Batch Date: [DD Mon YYYY]
+- Min Experience & Cut-off: [e.g. Min 1-2 yrs role experience; Shortlist score >= 75, Backup 62-74]
+
+Tasks:
+1. Extract text from PDF and DOCX resumes; flag unreadable/scanned/image-only PDFs as "Needs OCR / Manual Review" instead of guessing.
+2. Extract Full Name, Contact Number (+92 format when available), Email, City/Area, Experience (yrs), Education, Screening Score (0-100), Status (Shortlisted, Backup / Pool, Needs OCR / Manual Review, Not Shortlisted), and concise Screening Notes tailored to the target role & city.
+3. Generate a styled multi-tab Excel workbook (.xlsx) with:
+   - Dashboard (KPIs, status & education breakdowns, charts)
+   - Shortlisted Candidates (with pipeline status dropdown & score formatting)
+   - Full Screening Log (all CVs with color-coded status badges)
+   - Quick Call Sheet (linked phone outreach list)
+4. Generate a paired .zip archive containing only the Shortlisted CVs renamed cleanly with rank, candidate name, role, and city.
+Provide direct downloadable files and a concise summary table.
